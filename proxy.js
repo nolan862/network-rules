@@ -12,7 +12,8 @@ function main(config) {
     `DOMAIN-SUFFIX,novolink.top,${proxyName}`,
     `DOMAIN-SUFFIX,paygrid.pro,${proxyName}`,
     `DOMAIN-SUFFIX,s-unionpay.com,${proxyName}`,
-    `DOMAIN-SUFFIX,ponypay.online,${proxyName}`
+    `DOMAIN-SUFFIX,ponypay.online,${proxyName}`,
+    `DOMAIN-SUFFIX,adminwego.com,${proxyName}`
     
   ];
 
